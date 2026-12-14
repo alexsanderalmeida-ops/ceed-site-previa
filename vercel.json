@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "ceed-cuidadores.com.br" }],
+      "destination": "https://www.ceed-cuidadores.com.br/$1",
+      "permanent": true
+    }
+  ]
+}
