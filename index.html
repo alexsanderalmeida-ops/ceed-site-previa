@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CEED — Cuidadores de idosos e enfermagem domiciliar no Rio</title>
+<meta name="description" content="Cuidadoras de idosos e técnicos de enfermagem na sua casa, no Rio de Janeiro e Grande Rio. Plantões de 12h ou 24h e equipe disponível 24 horas.">
+<meta property="og:title" content="CEED — Cuidadores e Enfermagem Domiciliar">
+<meta property="og:description" content="Cuidadoras de idosos e técnicos de enfermagem na sua casa. Plantões de 12h ou 24h no Rio e Grande Rio.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.ceed-cuidadores.com.br/">
+<meta property="og:image" content="https://www.ceed-cuidadores.com.br/img/logo-ceed.webp">
+<meta name="theme-color" content="#fbf8f1">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="robots" content="noindex">
+<link rel="preload" href="fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Fraunces";src:url(fraunces-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(fraunces-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Inter";src:url(inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+
+:root{
+ --cream:#fbf8f1; --cream2:#f4eee2; --paper:#fffdf9;
+ --ink:#14213a; --navy:#1d3557; --navy2:#13243d;
+ --orange:#c4562b; --orange2:#a8461f; --peach:#f6e4d8;
+ --muted:#5e6676; --line:#e7dfd1; --line2:rgba(20,33,58,.12);
+ --serif:"Fraunces",Georgia,"Times New Roman",serif;
+ --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+:focus-visible{outline:2px solid var(--orange);outline-offset:3px;border-radius:4px}
+
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--navy);letter-spacing:-.015em;line-height:1.08}
+h1{font-size:clamp(2.5rem,5vw,4rem)}
+h2{font-size:clamp(2rem,3.8vw,3rem)}
+h3{font-size:1.3rem;line-height:1.2}
+em{font-style:italic;color:var(--orange)}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:.74rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);margin-bottom:18px}
+.kicker::before{content:"";width:28px;height:1px;background:currentColor}
+.lead{font-size:1.1rem;color:var(--muted);max-width:560px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 .95rem/1 var(--sans);text-decoration:none;border-radius:999px;padding:17px 28px;border:1px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-primary{background:var(--navy);color:#fff}
+.btn-primary:hover{background:var(--ink);transform:translateY(-1px)}
+.btn-accent{background:var(--orange);color:#fff}
+.btn-accent:hover{background:var(--orange2);transform:translateY(-1px)}
+.btn-line{border-color:var(--line2);color:var(--navy);background:transparent}
+.btn-line:hover{border-color:var(--navy)}
+.wa{width:18px;height:18px;fill:currentColor;flex:none}
+.arrow{transition:transform .2s}
+a:hover .arrow{transform:translateX(3px)}
+
+/* cabeçalho */
+header{position:sticky;top:0;z-index:30;background:rgba(251,248,241,.86);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.rolou{border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:80px;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:52px;height:auto}
+.brand b{display:block;font-family:var(--serif);font-weight:600;font-size:1.35rem;letter-spacing:.06em;color:var(--navy);line-height:1}
+.brand small{display:block;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.menu{display:flex;gap:34px;font-size:.92rem;font-weight:500}
+.menu a{text-decoration:none;color:var(--ink);opacity:.75;transition:opacity .2s}
+.menu a:hover{opacity:1}
+.nav .btn{padding:13px 20px;font-size:.88rem}
+
+/* topo */
+.hero{padding:72px 0 96px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:72px;align-items:center}
+.hero h1{margin-bottom:26px}
+.hero .lead{margin-bottom:38px}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.fatos{display:flex;flex-wrap:wrap;margin-top:54px;border-top:1px solid var(--line)}
+.fatos div{padding:22px 32px 0 0;margin-right:32px;border-right:1px solid var(--line)}
+.fatos div:last-child{border-right:0;margin-right:0}
+.fatos strong{display:block;font-family:var(--serif);font-weight:500;font-size:1.6rem;color:var(--navy);line-height:1.1}
+.fatos span{font-size:.84rem;color:var(--muted)}
+
+/* moldura em arco: recebe o vídeo do idoso com a cuidadora */
+.arco{position:relative;aspect-ratio:4/5;max-width:470px;justify-self:end;width:100%}
+.arco-in{position:absolute;inset:0;border-radius:999px 999px 28px 28px;overflow:hidden;background:linear-gradient(160deg,#f7e3d5 0%,#efd2bf 45%,#e9c3ab 100%)}
+.arco-in::before{content:"";position:absolute;inset:-30%;background:radial-gradient(35% 35% at 30% 30%,rgba(255,255,255,.55),transparent 70%),radial-gradient(40% 40% at 75% 70%,rgba(196,86,43,.18),transparent 70%);animation:luz 16s ease-in-out infinite alternate}
+@keyframes luz{to{transform:translate(8%,-6%) rotate(8deg)}}
+.arco-in video,.arco-in .foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.arco-in .foto{animation:kenburns 22s ease-in-out infinite alternate}
+@keyframes kenburns{to{transform:scale(1.1)}}
+.arco-in .foto{object-position:45% 50%}
+.arco.com-video .foto{display:none}
+.arco::after{content:"";position:absolute;inset:-14px;border:1px solid var(--line);border-radius:999px 999px 38px 38px;pointer-events:none}
+.selo-flut{position:absolute;left:-44px;bottom:56px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;display:flex;gap:14px;align-items:center;box-shadow:0 20px 50px rgba(20,33,58,.12);animation:flut 7s ease-in-out infinite}
+@keyframes flut{50%{transform:translateY(-8px)}}
+.selo-flut .ponto{width:10px;height:10px;border-radius:50%;background:#2fa86a;box-shadow:0 0 0 5px rgba(47,168,106,.15);flex:none}
+.selo-flut b{display:block;font-size:.92rem;color:var(--navy)}
+.selo-flut span{font-size:.8rem;color:var(--muted)}
+
+/* seções */
+section{padding:110px 0}
+.paper{background:var(--paper)}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:64px}
+.head .lead{justify-self:end}
+
+/* por que */
+.pilares{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.pilar{padding:38px 36px 0 0}
+.pilar+.pilar{padding-left:36px;border-left:1px solid var(--line)}
+.pilar h3{margin:22px 0 10px}
+.pilar p{color:var(--muted)}
+.ico{width:52px;height:52px;border-radius:50%;background:var(--peach);color:var(--orange);display:grid;place-items:center}
+.ico svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+
+/* serviços */
+.servicos{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.serv{background:var(--paper);padding:40px 36px 44px;position:relative;transition:background .3s}
+.serv:hover{background:#fff}
+.serv .n{position:absolute;top:36px;right:36px;font-family:var(--serif);font-style:italic;color:var(--orange);font-size:.95rem}
+.serv h3{margin:26px 0 10px}
+.serv p{color:var(--muted);font-size:.96rem}
+.serv.cta{background:var(--navy);color:#cfd8e6;display:flex;flex-direction:column;justify-content:space-between}
+.serv.cta:hover{background:var(--navy)}
+.serv.cta p{color:#b9c5d8}
+.serv.cta h3{color:#fff;margin-top:0;font-size:1.6rem}
+.serv.cta a{color:#fff;font-weight:600;text-decoration:none;display:inline-flex;gap:8px;align-items:center;margin-top:28px}
+
+/* plantões */
+.planos{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.plano{border:1px solid var(--line);border-radius:24px;padding:44px;background:var(--cream);display:flex;flex-direction:column}
+.plano .t{display:flex;align-items:baseline;gap:14px;margin-bottom:18px}
+.plano .t strong{font-family:var(--serif);font-weight:400;font-size:4.2rem;line-height:.9;color:var(--navy);letter-spacing:-.03em}
+.plano .t span{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.plano p{color:var(--muted);margin-bottom:24px;max-width:420px}
+.plano ul{list-style:none;margin:0 0 34px;display:grid;gap:10px;font-size:.95rem;flex:1;align-content:start}
+.plano li{display:flex;gap:12px;align-items:center}
+.plano li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--orange);flex:none}
+.plano .btn{align-self:flex-start}
+.plano.dest{background:var(--navy);border-color:var(--navy)}
+.plano.dest strong,.plano.dest li{color:#fff}
+.plano.dest p,.plano.dest .t span{color:#b9c5d8}
+
+/* teste */
+.teste{margin-top:24px;border:1px solid var(--line);border-radius:24px;padding:40px 44px;background:var(--cream2);display:grid;grid-template-columns:.8fr 1.2fr;gap:48px}
+.teste h3{font-size:1.7rem;margin-bottom:10px}
+.teste .lado p{color:var(--muted);font-size:.95rem}
+.q+.q{margin-top:22px}
+.q p{font-size:.85rem;font-weight:600;color:var(--navy);margin-bottom:10px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{font:500 .9rem/1 var(--sans);padding:12px 18px;border-radius:999px;border:1px solid var(--line2);background:var(--paper);color:var(--ink);cursor:pointer;transition:.15s}
+.opt:hover{border-color:var(--navy)}
+.opt[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.resultado{display:none;margin-top:28px;padding-top:26px;border-top:1px solid var(--line)}
+.resultado.on{display:block;animation:sobe .45s ease}
+.resultado strong{font-family:var(--serif);font-weight:500;font-size:1.5rem;color:var(--navy);display:block}
+.resultado p{color:var(--muted);margin:6px 0 20px}
+@keyframes sobe{from{opacity:0;transform:translateY(8px)}}
+
+/* como funciona + orçamento */
+.escuro{background:var(--navy2);color:#b9c5d8}
+.escuro h2,.escuro h3{color:#fff}
+.escuro .kicker{color:#f0a07c}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:88px;align-items:start}
+.passos{margin-top:48px;display:grid}
+.passo{display:grid;grid-template-columns:56px 1fr;gap:20px;padding:26px 0;border-top:1px solid rgba(255,255,255,.12)}
+.passo:last-child{border-bottom:1px solid rgba(255,255,255,.12)}
+.passo .n{font-family:var(--serif);font-style:italic;font-size:2rem;color:#f0a07c;line-height:1}
+.passo h3{font-size:1.2rem;margin-bottom:4px}
+.form{background:var(--paper);border-radius:24px;padding:44px;color:var(--ink);display:grid;gap:18px}
+.form h3{color:var(--navy);font-size:1.8rem}
+.form .sub{color:var(--muted);font-size:.95rem;margin-top:-8px}
+.form label{display:grid;gap:8px;font-size:.8rem;font-weight:600;color:var(--navy);letter-spacing:.02em}
+.form input,.form select{font:400 1rem var(--sans);color:var(--ink);background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:15px 16px;width:100%;appearance:none;-webkit-appearance:none;transition:border-color .2s,background .2s}
+.form select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%231d3557' stroke-width='1.6'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:40px}
+.form input:focus,.form select:focus{outline:none;border-color:var(--navy);background-color:#fff}
+.form .duas{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form .btn{width:100%;margin-top:6px}
+.form small{font-size:.78rem;color:var(--muted);text-align:center}
+
+/* dúvidas */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:88px}
+.faq-grid .lado p{color:var(--muted);margin:18px 0 30px}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:28px 0;display:flex;justify-content:space-between;align-items:center;gap:24px;font-family:var(--serif);font-size:1.3rem;color:var(--navy)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{width:34px;height:34px;border-radius:50%;border:1px solid var(--line2);flex:none;position:relative;transition:background .3s}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:var(--navy);transform:translate(-50%,-50%)}
+.faq summary i::after{transform:translate(-50%,-50%) rotate(90deg);transition:opacity .3s}
+.faq details[open] summary i{background:var(--navy);border-color:var(--navy)}
+.faq details[open] summary i::before{background:#fff}
+.faq details[open] summary i::after{opacity:0}
+.faq details p{color:var(--muted);padding:0 64px 28px 0;max-width:640px}
+
+/* trabalhe conosco */
+.trab{padding:0 0 110px}
+.trab .caixa{border:1px solid var(--line);border-radius:24px;padding:36px 44px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:var(--paper)}
+.trab h3{font-size:1.5rem}
+.trab p{color:var(--muted);font-size:.95rem;margin-top:4px}
+
+/* rodapé */
+footer{background:var(--navy2);color:#9fb0c8;padding:80px 0 34px;font-size:.92rem}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px}
+footer .brand b{color:#fff}
+footer .brand small{color:#9fb0c8}
+footer .brand img{background:var(--cream);border-radius:14px;padding:6px;width:58px}
+footer .marca-txt{margin-top:22px;max-width:320px}
+footer h4{font:600 .72rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:18px}
+footer p+p{margin-top:10px}
+footer a{color:#fff;text-decoration:none}
+footer a:hover{text-decoration:underline}
+.copy{margin-top:64px;padding-top:26px;border-top:1px solid rgba(255,255,255,.1);font-size:.8rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.flutuante{position:fixed;right:22px;bottom:22px;z-index:40;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px rgba(20,33,58,.25);transition:transform .2s}
+.flutuante:hover{transform:scale(1.06)}
+.flutuante .wa{width:28px;height:28px}
+
+
+/* fotos */
+.porque{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:stretch}
+.foto-alta{margin:0;border-radius:24px;overflow:hidden;min-height:420px}
+.foto-alta img{width:100%;height:100%;object-fit:cover;object-position:45% 50%}
+.porque .pilares{grid-template-columns:1fr;border-top:0}
+.porque .pilar,.porque .pilar+.pilar{padding:28px 0;border-left:0;border-top:1px solid var(--line);display:grid;grid-template-columns:52px 1fr;column-gap:22px}
+.porque .pilar:last-child{border-bottom:1px solid var(--line)}
+.porque .pilar h3{margin:4px 0 6px}
+.porque .pilar .ico{grid-row:span 2}
+.faixa-foto{padding:0 0 110px;background:var(--cream)}
+.faixa{position:relative;border-radius:28px;overflow:hidden;min-height:440px;display:flex;align-items:flex-end;justify-content:flex-end}
+.faixa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.faixa::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(19,36,61,.82) 0%,rgba(19,36,61,.45) 45%,rgba(19,36,61,0) 75%)}
+.faixa-txt{position:relative;z-index:1;padding:56px;max-width:560px}
+.faixa-txt h2{color:#fff;margin-bottom:28px}
+.faixa-txt .kicker{color:#f0a07c}
+.foto-faq{margin:40px 0 0;border-radius:24px;overflow:hidden;aspect-ratio:4/3}
+.foto-faq img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+
+/* aparecer ao rolar */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rv.on{opacity:1;transform:none}
+
+@media (max-width:980px){
+ .menu{display:none}
+ .hero-grid,.duo,.faq-grid,.teste,.head{grid-template-columns:1fr;gap:48px}
+ .head .lead{justify-self:start}
+ .arco{justify-self:center;max-width:400px}
+ .servicos{grid-template-columns:1fr 1fr}
+ .pilares{grid-template-columns:1fr}
+ .pilar,.pilar+.pilar{padding:30px 0;border-left:0;border-bottom:1px solid var(--line)}
+ .fgrid{grid-template-columns:1fr 1fr}
+ .porque{grid-template-columns:1fr;gap:36px}
+ .foto-alta{min-height:0;aspect-ratio:4/3}
+}
+@media (max-width:640px){
+ .wrap{padding:0 22px}
+ section{padding:76px 0}
+ .hero{padding:40px 0 70px}
+ .nav{height:70px}
+ .brand small{display:none}
+ .nav .btn span{display:none}
+ .nav .btn{padding:12px}
+ .servicos,.planos,.fgrid,.form .duas{grid-template-columns:1fr}
+ .plano,.form,.teste{padding:30px 24px}
+ .fatos{display:grid;grid-template-columns:repeat(3,1fr)}
+ .fatos div{padding:18px 10px 0 0;margin-right:10px}
+ .fatos strong{font-size:1.1rem}
+ .fatos span{font-size:.74rem;display:block;line-height:1.3}
+ .arco{max-width:310px}
+ .actions .btn{flex:1 1 100%}
+ .selo-flut{left:-8px;bottom:24px}
+ .head{margin-bottom:40px}
+ .faq details p{padding-right:0}
+ .trab .caixa{padding:30px 24px}
+ .faixa{min-height:380px}
+ .faixa-txt{padding:32px 26px}
+ .faixa::after{background:linear-gradient(0deg,rgba(19,36,61,.88) 0%,rgba(19,36,61,.35) 60%,rgba(19,36,61,.1) 100%)}
+ .faixa-foto{padding-bottom:76px}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .js .rv{opacity:1;transform:none}
+}
+</style>
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<svg style="display:none" aria-hidden="true">
+ <symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.5-.3z"/></symbol>
+</svg>
+
+<header id="topo-header">
+ <div class="wrap nav">
+  <a class="brand" href="#topo"><img src="simbolo-ceed.webp" alt="" width="52" height="45"><span><b>CEED</b><small>Cuidadores e Enfermagem</small></span></a>
+  <nav class="menu" aria-label="Seções">
+   <a href="#servicos">Serviços</a><a href="#plantoes">Plantões</a><a href="#como-funciona">Como funciona</a><a href="#perguntas">Dúvidas</a>
+  </nav>
+  <a class="btn btn-primary" data-wa="Olá! Vim pelo site e gostaria de um orçamento." href="https://wa.me/5521974142503"><svg class="wa"><use href="#wa"/></svg><span>Fale conosco</span></a>
+ </div>
+</header>
+
+<main id="topo">
+
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <p class="kicker rv">Cuidado domiciliar · Rio e Grande Rio</p>
+   <h1 class="rv">Cuidado em casa, com <em>carinho</em> e segurança.</h1>
+   <p class="lead rv">Cuidadoras de idosos e técnicos de enfermagem em plantões de 12 ou 24 horas, para a sua família ter tranquilidade todos os dias.</p>
+   <div class="actions rv">
+    <a class="btn btn-accent" data-wa="Olá! Vim pelo site e gostaria de um orçamento." href="https://wa.me/5521974142503"><svg class="wa"><use href="#wa"/></svg>Pedir orçamento</a>
+    <a class="btn btn-line" href="#qual-plantao">Qual plantão eu preciso? <span class="arrow">→</span></a>
+   </div>
+   <div class="fatos rv">
+    <div><strong>12h · 24h</strong><span>Plantões de dia ou à noite</span></div>
+    <div><strong>24 horas</strong><span>Equipe disponível</span></div>
+    <div><strong>50+</strong><span>Profissionais</span></div>
+   </div>
+  </div>
+
+  <!-- Moldura do topo. Para o vídeo do idoso com a profissional, salve
+       media/hero.mp4 (curto, sem som). Sem ele, aparece a foto. -->
+  <div class="arco rv" id="arco">
+   <div class="arco-in" id="arcoIn">
+    <img class="foto" src="https://images.unsplash.com/photo-1702648156180-25d8be9c9527?auto=format&fit=crop&w=1100&q=72" srcset="https://images.unsplash.com/photo-1702648156180-25d8be9c9527?auto=format&fit=crop&w=480&q=72 480w, https://images.unsplash.com/photo-1702648156180-25d8be9c9527?auto=format&fit=crop&w=800&q=72 800w, https://images.unsplash.com/photo-1702648156180-25d8be9c9527?auto=format&fit=crop&w=1100&q=72 1100w" sizes="(max-width:980px) 90vw, 470px" alt="Cuidadora conversando e rindo com um senhor idoso no sofá" fetchpriority="high" decoding="async">
+    <video id="heroVideo" muted loop playsinline preload="none" hidden></video>
+   </div>
+   <div class="selo-flut"><span class="ponto"></span><div><b>Atendimento pelo WhatsApp</b><span>(21) 97414-2503</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="paper" id="por-que">
+ <div class="wrap">
+  <div class="head">
+   <div class="rv"><p class="kicker">Por que a CEED</p><h2>Confiança é o que entra na sua casa primeiro.</h2></div>
+   <p class="lead rv">Cada detalhe do nosso trabalho existe para que você não precise se preocupar.</p>
+  </div>
+  <div class="porque">
+   <figure class="foto-alta rv"><img class="" src="https://images.unsplash.com/photo-1765896387377-e293914d1e69?auto=format&fit=crop&w=1000&q=72" srcset="https://images.unsplash.com/photo-1765896387377-e293914d1e69?auto=format&fit=crop&w=500&q=72 500w, https://images.unsplash.com/photo-1765896387377-e293914d1e69?auto=format&fit=crop&w=800&q=72 800w, https://images.unsplash.com/photo-1765896387377-e293914d1e69?auto=format&fit=crop&w=1000&q=72 1000w" sizes="(max-width:980px) 90vw, 480px" alt="Cuidadora rindo com uma senhora idosa" loading="lazy" decoding="async"></figure>
+  <div class="pilares">
+   <div class="pilar rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21.5s7.5-3.6 7.5-9.4V5.3L12 2.5 4.5 5.3v6.8c0 5.8 7.5 9.4 7.5 9.4z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg></div><h3>Profissionais selecionadas</h3><p>Seleção feita pela nossa equipe, com antecedentes criminais conferidos.</p></div>
+   <div class="pilar rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3.5 10.5 12 3.5l8.5 7"/><path d="M5.5 9v11.5h13V9"/><path d="M12 17.5s-3-1.8-3-4a1.6 1.6 0 0 1 3-.8 1.6 1.6 0 0 1 3 .8c0 2.2-3 4-3 4z"/></svg></div><h3>Do jeito da sua casa</h3><p>O plantão segue a rotina, a dieta e os remédios do seu familiar.</p></div>
+   <div class="pilar rv"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div><h3>Sempre por perto</h3><p>Se a cuidadora precisar faltar, nossa equipe organiza a cobertura, 24 horas por dia.</p></div>
+  </div>
+  </div>
+ </div>
+</section>
+
+<section id="servicos">
+ <div class="wrap">
+  <div class="head">
+   <div class="rv"><p class="kicker">Serviços</p><h2>Tudo o que o dia a dia pede.</h2></div>
+   <p class="lead rv">Da companhia aos cuidados de enfermagem, sempre conforme a orientação médica.</p>
+  </div>
+  <div class="servicos rv">
+   <div class="serv"><span class="n">01</span><div class="ico"><svg viewBox="0 0 24 24"><circle cx="8.5" cy="7" r="3"/><circle cx="16.5" cy="8" r="2.5"/><path d="M3 20v-1.5A4.5 4.5 0 0 1 7.5 14h2a4.5 4.5 0 0 1 4.5 4.5V20"/><path d="M15 13.5h1.5a4 4 0 0 1 4 4V20"/></svg></div><h3>Companhia e acompanhamento</h3><p>Presença atenta e apoio para se locomover com segurança.</p></div>
+   <div class="serv"><span class="n">02</span><div class="ico"><svg viewBox="0 0 24 24"><path d="M7 3v8M4.5 3v5a2.5 2.5 0 0 0 5 0V3M7 11v10"/><path d="M17 21V3c-2 1.2-3 3.6-3 7v3h3"/></svg></div><h3>Higiene e alimentação</h3><p>Banho, troca e refeições no horário, respeitando a dieta indicada.</p></div>
+   <div class="serv"><span class="n">03</span><div class="ico"><svg viewBox="0 0 24 24"><rect x="3.2" y="8.5" width="17.6" height="7" rx="3.5" transform="rotate(-35 12 12)"/><path d="m9.6 8.6 4.8 6.8"/></svg></div><h3>Remédios na hora certa</h3><p>Administração conforme a prescrição, sem atrasos nem esquecimentos.</p></div>
+   <div class="serv"><span class="n">04</span><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 18V6M3 14h18v4"/><path d="M21 18v-3.5a3 3 0 0 0-3-3h-7V14"/><circle cx="7" cy="11" r="2"/></svg></div><h3>Pós-operatório</h3><p>Recuperação em casa, seguindo as orientações da equipe médica.</p></div>
+   <div class="serv"><span class="n">05</span><div class="ico"><svg viewBox="0 0 24 24"><path d="M5 3v5a5 5 0 0 0 10 0V3"/><path d="M10 13v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/></svg></div><h3>Técnicos de enfermagem</h3><p>Para cuidados que exigem formação técnica em enfermagem.</p></div>
+   <div class="serv cta"><h3>Precisa de outro tipo de cuidado?</h3><p>Conte a situação do seu familiar e indicamos o melhor caminho.</p><a data-wa="Olá! Vim pelo site e queria tirar uma dúvida sobre os serviços." href="https://wa.me/5521974142503">Conversar no WhatsApp <span class="arrow">→</span></a></div>
+  </div>
+ </div>
+</section>
+
+<div class="faixa-foto">
+ <div class="wrap">
+  <div class="faixa rv">
+   <img class="" src="https://images.unsplash.com/photo-1543333995-a78aea2eee50?auto=format&fit=crop&w=2000&q=72" srcset="https://images.unsplash.com/photo-1543333995-a78aea2eee50?auto=format&fit=crop&w=800&q=72 800w, https://images.unsplash.com/photo-1543333995-a78aea2eee50?auto=format&fit=crop&w=1400&q=72 1400w, https://images.unsplash.com/photo-1543333995-a78aea2eee50?auto=format&fit=crop&w=2000&q=72 2000w" sizes="100vw" alt="Cuidadora passeando com uma senhora em cadeira de rodas ao pôr do sol" loading="lazy" decoding="async">
+   <div class="faixa-txt">
+    <p class="kicker">Nosso compromisso</p>
+    <h2>Cuidar é estar presente, todos os dias.</h2>
+    <a class="btn btn-accent" data-wa="Olá! Vim pelo site e gostaria de um orçamento." href="https://wa.me/5521974142503"><svg class="wa"><use href="#wa"/></svg>Falar com a CEED</a>
+   </div>
+  </div>
+ </div>
+</div>
+
+<section class="paper" id="plantoes">
+ <div class="wrap">
+  <div class="head">
+   <div class="rv"><p class="kicker">Plantões</p><h2>Escolha o plantão ideal.</h2></div>
+   <p class="lead rv">Os dois formatos funcionam de dia ou à noite, todos os dias da semana.</p>
+  </div>
+  <div class="planos">
+   <div class="plano rv">
+    <div class="t"><strong>12h</strong><span>Diurno ou noturno</span></div>
+    <p>Para quem precisa de ajuda em parte do dia, enquanto a família trabalha ou descansa.</p>
+    <ul><li>Rotina, higiene e refeições</li><li>Remédios no horário</li><li>Companhia e segurança</li></ul>
+    <a class="btn btn-line" data-wa="Olá! Vim pelo site e gostaria de um orçamento de plantão de 12 horas." href="https://wa.me/5521974142503">Orçamento 12h <span class="arrow">→</span></a>
+   </div>
+   <div class="plano dest rv">
+    <div class="t"><strong>24h</strong><span>Cuidado contínuo</span></div>
+    <p>Para quem não pode ficar sozinho: acamados, pós-operatório ou alta dependência.</p>
+    <ul><li>Cuidado dia e noite, sem intervalos</li><li>Menos trocas de turno</li><li>Mais vínculo com a profissional</li></ul>
+    <a class="btn btn-accent" data-wa="Olá! Vim pelo site e gostaria de um orçamento de plantão de 24 horas." href="https://wa.me/5521974142503">Orçamento 24h <span class="arrow">→</span></a>
+   </div>
+  </div>
+
+  <div class="teste rv" id="qual-plantao">
+   <div class="lado"><h3>Ainda em dúvida?</h3><p>Responda três perguntas e sugerimos o plantão. A mensagem para o WhatsApp já sai pronta.</p></div>
+   <div>
+    <div class="q" data-q="sozinho"><p>Ele pode ficar sozinho em algum momento?</p>
+     <div class="opts"><button class="opt" type="button" data-v="sim">Sim, algumas horas</button><button class="opt" type="button" data-v="nao">Não, nunca</button></div></div>
+    <div class="q" data-q="mobilidade"><p>Como está a mobilidade?</p>
+     <div class="opts"><button class="opt" type="button" data-v="anda">Anda sozinho</button><button class="opt" type="button" data-v="ajuda">Anda com ajuda</button><button class="opt" type="button" data-v="acamado">Acamado</button></div></div>
+    <div class="q" data-q="quando"><p>Quando precisa do cuidado?</p>
+     <div class="opts"><button class="opt" type="button" data-v="dia">De dia</button><button class="opt" type="button" data-v="noite">À noite</button><button class="opt" type="button" data-v="sempre">Dia e noite</button></div></div>
+    <div class="resultado" id="resultado" aria-live="polite">
+     <strong id="resTitulo"></strong>
+     <p id="resTexto"></p>
+     <a class="btn btn-primary" id="resBotao" href="https://wa.me/5521974142503"><svg class="wa"><use href="#wa"/></svg>Pedir orçamento com essas respostas</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="escuro" id="como-funciona">
+ <div class="wrap duo">
+  <div class="rv" id="contato">
+   <p class="kicker">Como funciona</p>
+   <h2>Do primeiro contato ao primeiro plantão.</h2>
+   <div class="passos">
+    <div class="passo"><span class="n">01</span><div><h3>Você chama no WhatsApp</h3><p>Conta como é a rotina e do que o seu familiar precisa.</p></div></div>
+    <div class="passo"><span class="n">02</span><div><h3>Enviamos a proposta</h3><p>Com o plantão indicado e o orçamento, sem compromisso.</p></div></div>
+    <div class="passo"><span class="n">03</span><div><h3>O cuidado começa</h3><p>A profissional assume o plantão e a nossa equipe segue disponível 24 horas.</p></div></div>
+   </div>
+  </div>
+  <form class="form rv" id="formOrc" novalidate>
+   <h3>Peça seu orçamento</h3>
+   <p class="sub">Leva 30 segundos. Você continua a conversa no WhatsApp.</p>
+   <div class="duas">
+    <label>Seu nome<input name="nome" autocomplete="name" placeholder="Maria"></label>
+    <label>Bairro ou cidade<input name="bairro" placeholder="Tijuca, Niterói…"></label>
+   </div>
+   <label>Plantão
+    <select name="plantao"><option>Ainda não sei</option><option>12 horas de dia</option><option>12 horas à noite</option><option>24 horas</option></select></label>
+   <label>Situação do familiar
+    <select name="situacao"><option>Independente, precisa de companhia</option><option>Precisa de ajuda em algumas tarefas</option><option>Depende de ajuda para quase tudo</option><option>Acamado ou pós-operatório</option></select></label>
+   <button class="btn btn-accent" type="submit"><svg class="wa"><use href="#wa"/></svg>Continuar no WhatsApp</button>
+   <small>Nada fica salvo no site: os dados vão só na sua mensagem.</small>
+  </form>
+ </div>
+</section>
+
+<section id="perguntas">
+ <div class="wrap faq-grid">
+  <div class="lado rv">
+   <p class="kicker">Dúvidas frequentes</p>
+   <h2>Perguntas que as famílias fazem.</h2>
+   <p>Não encontrou o que procurava? A nossa equipe responde pelo WhatsApp.</p>
+   <a class="btn btn-line" data-wa="Olá! Vim pelo site e tenho uma dúvida." href="https://wa.me/5521974142503">Tirar uma dúvida <span class="arrow">→</span></a>
+   <figure class="foto-faq"><img class="" src="https://images.unsplash.com/photo-1773227055624-07b515ba87c5?auto=format&fit=crop&w=800&q=72" srcset="https://images.unsplash.com/photo-1773227055624-07b515ba87c5?auto=format&fit=crop&w=500&q=72 500w, https://images.unsplash.com/photo-1773227055624-07b515ba87c5?auto=format&fit=crop&w=800&q=72 800w" sizes="(max-width:980px) 90vw, 420px" alt="Cuidadora ajudando uma senhora com andador" loading="lazy" decoding="async"></figure>
+  </div>
+  <div class="faq rv">
+   <details><summary>Cuidadora ou técnico de enfermagem? <i></i></summary><p>A cuidadora cuida da rotina: companhia, higiene, alimentação e remédios conforme a prescrição. O técnico de enfermagem é indicado para cuidados que exigem formação técnica. Na dúvida, indicamos o profissional certo.</p></details>
+   <details><summary>Quanto custa o plantão? <i></i></summary><p>Depende do formato (12h ou 24h), do período e do cuidado necessário. O orçamento pelo WhatsApp é sem compromisso.</p></details>
+   <details><summary>E se a cuidadora precisar faltar? <i></i></summary><p>Nossa equipe fica disponível 24 horas e organiza a cobertura do plantão.</p></details>
+   <details><summary>Quais regiões vocês atendem? <i></i></summary><p>Rio de Janeiro e Grande Rio: Baixada Fluminense, Niterói e São Gonçalo.</p></details>
+  </div>
+ </div>
+</section>
+
+<div class="trab">
+ <div class="wrap">
+  <div class="caixa rv">
+   <div><h3>É cuidadora de idosos?</h3><p>Venha fazer parte da equipe CEED. Envie seu currículo pelo WhatsApp (21) 96744-5989.</p></div>
+   <a class="btn btn-line" href="https://wa.me/5521967445989?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20trabalhar%20na%20CEED.">Enviar currículo <span class="arrow">→</span></a>
+  </div>
+ </div>
+</div>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fgrid">
+   <div>
+    <a class="brand" href="#topo"><img src="simbolo-ceed.webp" alt="" width="58" height="50"><span><b>CEED</b><small>Cuidadores e Enfermagem Domiciliar</small></span></a>
+    <p class="marca-txt">Cuidado domiciliar para quem você ama, com carinho e segurança.</p>
+   </div>
+   <div>
+    <h4>Contato</h4>
+    <p>Orçamentos<br><a data-wa="Olá! Vim pelo site e gostaria de um orçamento." href="https://wa.me/5521974142503">(21) 97414-2503</a></p>
+    <p>Trabalhe conosco<br><a href="https://wa.me/5521967445989">(21) 96744-5989</a></p>
+   </div>
+   <div>
+    <h4>Onde atendemos</h4>
+    <p>Rio de Janeiro e Grande Rio:<br>Baixada Fluminense, Niterói e São Gonçalo.</p>
+   </div>
+  </div>
+  <div class="copy"><span>© 2026 CEED — Cuidadores e Enfermagem Domiciliar</span><span>ceed-cuidadores.com.br</span></div>
+ </div>
+</footer>
+
+<a class="flutuante" aria-label="Falar no WhatsApp" data-wa="Olá! Vim pelo site e gostaria de um orçamento." href="https://wa.me/5521974142503"><svg class="wa"><use href="#wa"/></svg></a>
+
+<script>
+// Número de orçamentos (WhatsApp). Para trocar, mude só aqui.
+var WHATSAPP = '5521974142503';
+function linkWa(msg){ return 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg); }
+
+// Conversão do Google Ads: conta o clique quando a tag do Google e CONVERSAO_WHATSAPP existirem.
+function registrarContato(){
+  try { if (window.gtag && window.CONVERSAO_WHATSAPP) gtag('event', 'conversion', { send_to: window.CONVERSAO_WHATSAPP }); } catch (e) {}
+}
+
+document.querySelectorAll('[data-wa]').forEach(function(a){
+  a.href = linkWa(a.getAttribute('data-wa'));
+  a.target = '_blank'; a.rel = 'noopener';
+  a.addEventListener('click', registrarContato);
+});
+
+// Linha sob o cabeçalho ao rolar
+var hd = document.getElementById('topo-header');
+addEventListener('scroll', function(){ hd.classList.toggle('rolou', scrollY > 10); }, { passive: true });
+
+var semMovimento = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Moldura do topo: se existir media/hero.mp4, o vídeo entra no lugar da foto.
+(function(){
+  if (semMovimento) return;
+  var v = document.getElementById('heroVideo'), arco = document.getElementById('arco');
+  v.addEventListener('loadeddata', function(){ v.hidden = false; arco.classList.add('com-video'); var p = v.play(); if (p && p.catch) p.catch(function(){}); });
+  v.preload = 'auto';
+  v.src = 'media/hero.mp4';
+})();
+
+// Aparecer ao rolar
+var obs = ('IntersectionObserver' in window && !semMovimento) ? new IntersectionObserver(function(es){
+  es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('on'); obs.unobserve(e.target); } });
+}, { threshold: .12, rootMargin: '0px 0px -40px 0px' }) : null;
+document.querySelectorAll('.rv').forEach(function(el, i){
+  if (!obs) { el.classList.add('on'); return; }
+  el.style.transitionDelay = ((i % 4) * 70) + 'ms';
+  obs.observe(el);
+});
+
+// Teste: qual plantão
+(function(){
+  var resp = {}, textos = {
+    sozinho:{sim:'pode ficar sozinho algumas horas', nao:'não pode ficar sozinho'},
+    mobilidade:{anda:'anda sozinho', ajuda:'anda com ajuda', acamado:'está acamado'},
+    quando:{dia:'de dia', noite:'à noite', sempre:'dia e noite'}
+  };
+  document.querySelectorAll('#qual-plantao .q').forEach(function(q){
+    q.querySelectorAll('.opt').forEach(function(b){
+      b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', function(){
+        q.querySelectorAll('.opt').forEach(function(x){ x.setAttribute('aria-pressed', 'false'); });
+        b.setAttribute('aria-pressed', 'true');
+        resp[q.getAttribute('data-q')] = b.getAttribute('data-v');
+        mostrar();
+      });
+    });
+  });
+  function mostrar(){
+    if (!resp.sozinho || !resp.mobilidade || !resp.quando) return;
+    var p24 = resp.sozinho === 'nao' || resp.mobilidade === 'acamado' || resp.quando === 'sempre';
+    var plantao = p24 ? 'plantão de 24 horas' : (resp.quando === 'noite' ? 'plantão de 12 horas à noite' : 'plantão de 12 horas de dia');
+    var texto = p24 ? 'O ideal é ter alguém o tempo todo, com menos trocas de turno.' : 'Um plantão de 12 horas cobre bem a rotina. Confirmamos tudo na conversa.';
+    document.getElementById('resTitulo').textContent = 'Sugestão: ' + plantao;
+    document.getElementById('resTexto').textContent = texto;
+    var msg = 'Olá! Vim pelo site e fiz o teste do plantão. Meu familiar ' + textos.sozinho[resp.sozinho] + ', ' +
+      textos.mobilidade[resp.mobilidade] + ' e precisa de cuidado ' + textos.quando[resp.quando] + '. Sugestão: ' + plantao + '. Gostaria de um orçamento.';
+    var bt = document.getElementById('resBotao');
+    bt.href = linkWa(msg); bt.target = '_blank'; bt.rel = 'noopener';
+    bt.onclick = registrarContato;
+    document.getElementById('resultado').classList.add('on');
+  }
+})();
+
+// Formulário de orçamento -> WhatsApp (nada é salvo no site)
+document.getElementById('formOrc').addEventListener('submit', function(e){
+  e.preventDefault();
+  var f = e.target, nome = f.nome.value.trim(), bairro = f.bairro.value.trim();
+  var msg = 'Olá! Vim pelo site e gostaria de um orçamento.' +
+    (nome ? '\nNome: ' + nome : '') + (bairro ? '\nBairro/cidade: ' + bairro : '') +
+    '\nPlantão: ' + f.plantao.value + '\nSituação: ' + f.situacao.value;
+  registrarContato();
+  window.open(linkWa(msg), '_blank', 'noopener');
+});
+</script>
+</body>
+</html>
