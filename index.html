@@ -90,7 +90,7 @@ header.rolou{border-bottom-color:var(--line)}
 .arco-in video,.arco-in .foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .arco-in .foto{animation:kenburns 22s ease-in-out infinite alternate}
 @keyframes kenburns{to{transform:scale(1.1)}}
-.arco-in .foto{object-position:45% 50%}
+.arco-in .foto{object-position:58% 40%}
 .arco.com-video .foto{display:none}
 .arco::after{content:"";position:absolute;inset:-14px;border:1px solid var(--line);border-radius:999px 999px 38px 38px;pointer-events:none}
 .selo-flut{position:absolute;left:-44px;bottom:56px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px;display:flex;gap:14px;align-items:center;box-shadow:0 20px 50px rgba(20,33,58,.12);animation:flut 7s ease-in-out infinite}
@@ -221,21 +221,21 @@ footer a:hover{text-decoration:underline}
 /* fotos */
 .porque{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:stretch}
 .foto-alta{margin:0;border-radius:24px;overflow:hidden;min-height:420px}
-.foto-alta img{width:100%;height:100%;object-fit:cover;object-position:45% 50%}
+.foto-alta img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
 .porque .pilares{grid-template-columns:1fr;border-top:0}
 .porque .pilar,.porque .pilar+.pilar{padding:28px 0;border-left:0;border-top:1px solid var(--line);display:grid;grid-template-columns:52px 1fr;column-gap:22px}
 .porque .pilar:last-child{border-bottom:1px solid var(--line)}
 .porque .pilar h3{margin:4px 0 6px}
 .porque .pilar .ico{grid-row:span 2}
 .faixa-foto{padding:0 0 110px;background:var(--cream)}
-.faixa{position:relative;border-radius:28px;overflow:hidden;min-height:440px;display:flex;align-items:flex-end;justify-content:flex-end}
-.faixa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
-.faixa::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(19,36,61,.82) 0%,rgba(19,36,61,.45) 45%,rgba(19,36,61,0) 75%)}
+.faixa{position:relative;border-radius:28px;overflow:hidden;min-height:440px;display:flex;align-items:flex-end}
+.faixa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 32%}
+.faixa::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(19,36,61,.85) 0%,rgba(19,36,61,.5) 40%,rgba(19,36,61,0) 65%)}
 .faixa-txt{position:relative;z-index:1;padding:56px;max-width:560px}
 .faixa-txt h2{color:#fff;margin-bottom:28px}
 .faixa-txt .kicker{color:#f0a07c}
 .foto-faq{margin:40px 0 0;border-radius:24px;overflow:hidden;aspect-ratio:4/3}
-.foto-faq img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.foto-faq img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 
 /* aparecer ao rolar */
 .js .rv{opacity:0;transform:translateY(22px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
@@ -323,7 +323,7 @@ footer a:hover{text-decoration:underline}
        media/hero.mp4 (curto, sem som). Sem ele, aparece a foto. -->
   <div class="arco rv" id="arco">
    <div class="arco-in" id="arcoIn">
-    <img class="foto" src="https://images.unsplash.com/photo-1702648156180-25d8be9c9527?auto=format&fit=crop&w=1100&q=72" srcset="https://images.unsplash.com/photo-1702648156180-25d8be9c9527?auto=format&fit=crop&w=480&q=72 480w, https://images.unsplash.com/photo-1702648156180-25d8be9c9527?auto=format&fit=crop&w=800&q=72 800w, https://images.unsplash.com/photo-1702648156180-25d8be9c9527?auto=format&fit=crop&w=1100&q=72 1100w" sizes="(max-width:980px) 90vw, 470px" alt="Cuidadora conversando e rindo com um senhor idoso no sofá" fetchpriority="high" decoding="async">
+    <img class="foto" src="https://images.pexels.com/photos/3768131/pexels-photo-3768131.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100" srcset="https://images.pexels.com/photos/3768131/pexels-photo-3768131.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=480 480w, https://images.pexels.com/photos/3768131/pexels-photo-3768131.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800 800w, https://images.pexels.com/photos/3768131/pexels-photo-3768131.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w" sizes="(max-width:980px) 90vw, 470px" alt="Cuidadora de mãos dadas com uma senhora idosa, as duas sorrindo" fetchpriority="high" decoding="async">
     <video id="heroVideo" muted loop playsinline preload="none" hidden></video>
    </div>
    <div class="selo-flut"><span class="ponto"></span><div><b>Atendimento pelo WhatsApp</b><span>(21) 97414-2503</span></div></div>
@@ -338,7 +338,7 @@ footer a:hover{text-decoration:underline}
    <p class="lead rv">Cada detalhe do nosso trabalho existe para que você não precise se preocupar.</p>
   </div>
   <div class="porque">
-   <figure class="foto-alta rv"><img class="" src="https://images.unsplash.com/photo-1765896387377-e293914d1e69?auto=format&fit=crop&w=1000&q=72" srcset="https://images.unsplash.com/photo-1765896387377-e293914d1e69?auto=format&fit=crop&w=500&q=72 500w, https://images.unsplash.com/photo-1765896387377-e293914d1e69?auto=format&fit=crop&w=800&q=72 800w, https://images.unsplash.com/photo-1765896387377-e293914d1e69?auto=format&fit=crop&w=1000&q=72 1000w" sizes="(max-width:980px) 90vw, 480px" alt="Cuidadora rindo com uma senhora idosa" loading="lazy" decoding="async"></figure>
+   <figure class="foto-alta rv"><img class="" src="https://images.pexels.com/photos/7551609/pexels-photo-7551609.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" srcset="https://images.pexels.com/photos/7551609/pexels-photo-7551609.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500 500w, https://images.pexels.com/photos/7551609/pexels-photo-7551609.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800 800w, https://images.pexels.com/photos/7551609/pexels-photo-7551609.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000 1000w" sizes="(max-width:980px) 90vw, 480px" alt="Cuidadora sorrindo ao lado de um senhor idoso no sofá" loading="lazy" decoding="async"></figure>
   <div class="pilares">
    <div class="pilar rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21.5s7.5-3.6 7.5-9.4V5.3L12 2.5 4.5 5.3v6.8c0 5.8 7.5 9.4 7.5 9.4z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg></div><h3>Profissionais selecionadas</h3><p>Seleção feita pela nossa equipe, com antecedentes criminais conferidos.</p></div>
    <div class="pilar rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3.5 10.5 12 3.5l8.5 7"/><path d="M5.5 9v11.5h13V9"/><path d="M12 17.5s-3-1.8-3-4a1.6 1.6 0 0 1 3-.8 1.6 1.6 0 0 1 3 .8c0 2.2-3 4-3 4z"/></svg></div><h3>Do jeito da sua casa</h3><p>O plantão segue a rotina, a dieta e os remédios do seu familiar.</p></div>
@@ -368,7 +368,7 @@ footer a:hover{text-decoration:underline}
 <div class="faixa-foto">
  <div class="wrap">
   <div class="faixa rv">
-   <img class="" src="https://images.unsplash.com/photo-1543333995-a78aea2eee50?auto=format&fit=crop&w=2000&q=72" srcset="https://images.unsplash.com/photo-1543333995-a78aea2eee50?auto=format&fit=crop&w=800&q=72 800w, https://images.unsplash.com/photo-1543333995-a78aea2eee50?auto=format&fit=crop&w=1400&q=72 1400w, https://images.unsplash.com/photo-1543333995-a78aea2eee50?auto=format&fit=crop&w=2000&q=72 2000w" sizes="100vw" alt="Cuidadora passeando com uma senhora em cadeira de rodas ao pôr do sol" loading="lazy" decoding="async">
+   <img class="" src="https://images.pexels.com/photos/8829192/pexels-photo-8829192.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2000" srcset="https://images.pexels.com/photos/8829192/pexels-photo-8829192.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800 800w, https://images.pexels.com/photos/8829192/pexels-photo-8829192.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1400 1400w, https://images.pexels.com/photos/8829192/pexels-photo-8829192.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2000 2000w" sizes="100vw" alt="Mulher abraçando uma senhora idosa na praia" loading="lazy" decoding="async">
    <div class="faixa-txt">
     <p class="kicker">Nosso compromisso</p>
     <h2>Cuidar é estar presente, todos os dias.</h2>
@@ -453,7 +453,7 @@ footer a:hover{text-decoration:underline}
    <h2>Perguntas que as famílias fazem.</h2>
    <p>Não encontrou o que procurava? A nossa equipe responde pelo WhatsApp.</p>
    <a class="btn btn-line" data-wa="Olá! Vim pelo site e tenho uma dúvida." href="https://wa.me/5521974142503">Tirar uma dúvida <span class="arrow">→</span></a>
-   <figure class="foto-faq"><img class="" src="https://images.unsplash.com/photo-1773227055624-07b515ba87c5?auto=format&fit=crop&w=800&q=72" srcset="https://images.unsplash.com/photo-1773227055624-07b515ba87c5?auto=format&fit=crop&w=500&q=72 500w, https://images.unsplash.com/photo-1773227055624-07b515ba87c5?auto=format&fit=crop&w=800&q=72 800w" sizes="(max-width:980px) 90vw, 420px" alt="Cuidadora ajudando uma senhora com andador" loading="lazy" decoding="async"></figure>
+   <figure class="foto-faq"><img class="" src="https://images.pexels.com/photos/7551681/pexels-photo-7551681.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" srcset="https://images.pexels.com/photos/7551681/pexels-photo-7551681.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500 500w, https://images.pexels.com/photos/7551681/pexels-photo-7551681.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800 800w" sizes="(max-width:980px) 90vw, 420px" alt="Cuidadora ajeitando a coberta de um senhor idoso na cama" loading="lazy" decoding="async"></figure>
   </div>
   <div class="faq rv">
    <details><summary>Cuidadora ou técnico de enfermagem? <i></i></summary><p>A cuidadora cuida da rotina: companhia, higiene, alimentação e remédios conforme a prescrição. O técnico de enfermagem é indicado para cuidados que exigem formação técnica. Na dúvida, indicamos o profissional certo.</p></details>
